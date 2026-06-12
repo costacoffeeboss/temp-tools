@@ -14,7 +14,7 @@ Convert-Temperature -Value 0 -From Celsius -To Kelvin         # 273.15
 
 ## Why?
 
-Becuase everyone needs a temperature converter at least once, and this one has no dependencies.
+Because everyone needs a temperature converter at least once, and this one has no dependencies.
 
 ## Running the tests
 
